@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grayson Guo — Creative Project for OpenSesame (Product Internship)</title>
+<style>
+  :root{
+    --ink:#12181f; --muted:#5b6773; --line:#e2e6ea; --bg:#fbfaf7;
+    --accent:#1f5f4e; --accent-soft:#e8f1ed; --warm:#c8611f;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+    line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto;padding:56px 28px 96px}
+  header{border-bottom:2px solid var(--ink);padding-bottom:28px;margin-bottom:48px}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+  h1{font-size:42px;line-height:1.15;margin:0 0 14px;letter-spacing:-.02em}
+  .sub{font-size:17px;color:var(--muted);margin:0}
+  .meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:26px;font-size:13px;color:var(--muted)}
+  .meta b{color:var(--ink);font-weight:600}
+  section{margin:56px 0 0}
+  .num{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:8px}
+  h2{font-size:26px;line-height:1.3;margin:0 0 18px;letter-spacing:-.01em}
+  h3{font-size:16px;margin:28px 0 6px}
+  p{margin:0 0 16px;font-size:16px}
+  ul{margin:0 0 16px;padding-left:20px}
+  li{margin:0 0 8px;font-size:16px}
+  .lead{font-size:18px;color:#26313c}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0 8px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+  .card h4{margin:0 0 8px;font-size:14px;letter-spacing:.02em}
+  .card p{font-size:14px;color:var(--muted);margin:0}
+  .demo{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;margin:24px 0}
+  .demo h4{margin:0 0 4px;font-size:15px}
+  .demo .hint{font-size:13px;color:var(--muted);margin:0 0 18px}
+  .row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}
+  label{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+  select,input[type=text]{font:inherit;font-size:14px;padding:9px 11px;border:1px solid #cdd4da;border-radius:8px;background:#fff;min-width:180px;color:var(--ink)}
+  button{font:inherit;font-size:14px;font-weight:600;padding:10px 18px;border:0;border-radius:8px;background:var(--accent);color:#fff;cursor:pointer}
+  button:hover{background:#17493c}
+  .out{margin-top:22px;border-top:1px dashed var(--line);padding-top:18px;display:none}
+  .out.on{display:block}
+  .out h5{margin:0 0 4px;font-size:15px}
+  .out .why{font-size:13px;color:var(--muted);margin:0 0 14px}
+  .week{border-left:3px solid var(--accent-soft);padding:2px 0 2px 14px;margin:0 0 14px}
+  .week b{font-size:13px;letter-spacing:.04em;color:var(--accent)}
+  .week p{font-size:14px;margin:2px 0 0}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0}
+  .chip{font-size:12px;background:var(--accent-soft);color:#17493c;border-radius:99px;padding:4px 10px}
+  .note{background:#fff;border-left:3px solid var(--warm);padding:16px 18px;border-radius:0 8px 8px 0;font-size:14px;color:#3a4652;margin:22px 0}
+  .foot{margin-top:64px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  @media(max-width:720px){h1{font-size:32px}.grid{grid-template-columns:1fr}.wrap{padding:36px 18px 64px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Creative Project · Product Internship, Summer 2027</div>
+  <h1>A good product starts from what people actually do — not from what the catalog promises.</h1>
+  <p class="sub">Grayson (Xinyi) Guo — Sociology B.A., Economics minor, UC San Diego, class of 2028</p>
+  <div class="meta">
+    <span><b>Applied for</b> Product Intern, Summer 2027</span>
+    <span><b>Format</b> short page + working demo</span>
+    <span><b>Built with</b> an AI assistant, in one afternoon</span>
+  </div>
+</header>
+
+<section>
+  <div class="num">01 — WHY OPENSESAME, AND WHERE THIS FITS MY CAREER</div>
+  <h2>I want to work on the gap between "a tool was rolled out" and "behavior actually changed."</h2>
+  <p class="lead">That gap is what I have been studying, from the other side of the table, for three years.</p>
+  <p>My sociology training is essentially one question: why do organizations and the people inside them do what they do — and why does the stated rule so often differ from the practice? Product work sits exactly on that fault line. A roadmap looks clean on a slide, but adoption, whether the manager reinforces the new way, and whether it survives the next reorg are what actually matter.</p>
+  <p>OpenSesame's position is unusual because it holds both halves: the content catalog and the platform that shows you what people actually did with it. That is the part I find genuinely interesting — not "do we have a course on this," but "can we show a customer that this course changed what their team does." This matches how the product team describes its own work: partnering closely with Engineering, guided by user feedback, data, and AI-driven insights, through human-centered design.</p>
+  <p>Long term, I want to work on evidence and measurement in human capital: how organizations decide what to invest in, and how they know whether it worked. My research background maps onto that product loop — understand the user, translate feedback into problems worth solving, and judge whether a recommendation actually holds up. The internship is the closest possible first step into that world.</p>
+</section>
+
+<section>
+  <div class="num">02 — WHAT I BRING</div>
+  <h2>Three things I can actually contribute on day one.</h2>
+  <div class="grid">
+    <div class="card">
+      <h4>Research that ends in a number</h4>
+      <p>At Frost &amp; Sullivan I sized the global generative-AI music market across seven dimensions: $558M in 2024 to $7.4B by 2035, 26.5% CAGR — eight pages, four days.</p>
+    </div>
+    <div class="card">
+      <h4>When the model fails, rebuild it</h4>
+      <p>A beverage-sector estimate broke: top-down penetration and bottom-up aggregation both gave nonsense. I rebuilt the market from leading players' disclosed GMV and share instead of shipping a wrong number.</p>
+    </div>
+    <div class="card">
+      <h4>Field research, end to end</h4>
+      <p>My own empirical study: research question, literature review, survey instrument, interview protocol, coding of both, analysis, write-up. That is where I learned that categories are arguments.</p>
+    </div>
+  </div>
+  <h3>And the workflow half</h3>
+  <p>At the Institute of Mental Health I mapped inpatient, emergency, and post-discharge care workflows to surface cross-department bottlenecks and coordination risks, then designed a KPI framework and process roadmaps to measure efficiency, patient experience, and risk. That is product thinking in another setting: map the real workflow, find where the rework happens, and define whether an improvement can be measured.</p>
+  <p>Tools: Excel daily (cleaning, pivots, charts), PowerPoint and Word for deliverables, coursework in probability and statistics, a Python-for-data-analysis course in progress. I use AI tools for research and drafting, and I verify their output against sources before it ships — which is a habit this project forced me to practice.</p>
+</section>
+
+<section>
+  <div class="num">03 — SOMETHING I BUILT WITH AI</div>
+  <h2>A skills-gap to learning-path builder — working, below.</h2>
+  <p>I picked a problem I actually have: given a role someone wants and the skills they already have, what should they learn next, in what order, and how would anyone know it worked? A catalog of 30,000 courses does not answer that. A short path with a stated rationale does.</p>
+
+  <div class="demo">
+    <h4>Try it — pick a target role and one skill you already have</h4>
+    <p class="hint">It returns a four-week path, the reason each module is there, and a check you can fail. Nothing is fetched; the logic is in this page.</p>
+    <div class="row">
+      <div>
+        <label for="role">Target role</label>
+        <select id="role">
+          <option value="marketing">Marketing associate (B2B SaaS)</option>
+          <option value="analyst">Data / business analyst</option>
+          <option value="ld">L&amp;D program manager</option>
+        </select>
+      </div>
+      <div>
+        <label for="skill">Skill you already have</label>
+        <select id="skill">
+          <option value="writing">Writing &amp; research</option>
+          <option value="excel">Excel &amp; spreadsheets</option>
+          <option value="facilitation">Facilitation &amp; interviews</option>
+        </select>
+      </div>
+      <button id="go">Build my path</button>
+    </div>
+    <div class="out" id="out">
+      <h5 id="outTitle"></h5>
+      <p class="why" id="outWhy"></p>
+      <div id="weeks"></div>
+      <div class="chips" id="chips"></div>
+    </div>
+  </div>
+
+  <h3>How I built it, honestly</h3>
+  <ul>
+    <li><b>The prompt was the work.</b> I did not ask for "a learning path tool." I specified the output I would accept: four weeks, each module justified in one sentence, each week ending in a check the learner can fail. The first two versions failed that bar — they produced course titles with no reason attached.</li>
+    <li><b>I wrote the data, the AI wrote the scaffolding.</b> The role-to-competency mapping and the "reason" lines are mine, from how I have seen these roles actually work. The AI produced the HTML, the state handling, and the layout, and it got the interaction wrong twice before it worked.</li>
+    <li><b>I checked the claims.</b> The AI's first draft asserted completion-rate statistics I could not source, so I cut them. What is left makes no claim it cannot support — which is the same rule I apply to a market sizing.</li>
+    <li><b>What excites me:</b> the loop, not the artifact. Prompt, get something wrong, look at why, narrow the specification. AI is moving L&amp;D away from assigned one-size content toward adaptive, evidence-based paths; it can handle the repetition and the synthesis, while humans keep the judgment about what good looks like. That close loop between "training was assigned" and "behavior changed" is where I want to work.</li>
+  </ul>
+
+  <div class="note">
+    <b>One more thing about me.</b> I am an F-1 student; I would work on CPT, which needs no sponsorship or filing from OpenSesame. The program runs June 17 to August 28, 2027 and I am available for the full window. I am also bilingual — native Mandarin, TOEFL 117/120 — which is a small edge in a company selling learning across markets.
+  </div>
+</section>
+
+<div class="foot">
+  Grayson (Xinyi) Guo · grguo@ucsd.edu · +1 858 214 6946 · San Diego, CA<br>
+  Built for the OpenSesame Product Internship application, December 2026. Demo logic runs locally in this page.
+</div>
+
+</div>
+
+<script>
+/* ===== 数据：角色 → 胜任力 → 学习模块 ===== */
+const DATA = {
+  marketing: {
+    label: "Marketing associate (B2B SaaS)",
+    comps: [
+      {id:"positioning", name:"Positioning & message testing"},
+      {id:"funnel", name:"Funnel & lifecycle basics"},
+      {id:"customer", name:"Customer evidence (interviews, case studies)"}
+    ],
+    modules: {
+      positioning: [
+        {w:1, t:"Write three positionings for one product, then have someone who does not work there pick the clearest", why:"Positioning is a judgment skill; you only learn it by producing alternatives and hearing which one a stranger can repeat back."},
+        {w:3, t:"Teardown: take two competitor pages and map claim → proof → audience", why:"Teardowns train the habit of asking what evidence sits under a claim, which is the core of B2B messaging."}
+      ],
+      funnel: [
+        {w:2, t:"Build a one-page funnel model in a spreadsheet: visits → MQL → SQL → closed, with assumed conversion rates you can defend", why:"Marketers who can model a funnel argue with finance in the same language; it also exposes which stage actually leaks."},
+        {w:4, t:"Take one live campaign's numbers and write a two-paragraph read: what moved, what you cannot attribute", why:"The discipline is separating what the data shows from what you hope it shows."}
+      ],
+      customer: [
+        {w:2, t:"Run three 20-minute customer interviews from a script you wrote; code the transcripts into themes", why:"Interviewing and coding is the fastest way to stop guessing what buyers care about."},
+        {w:4, t:"Turn one interview into a 400-word case study with a number in the headline", why:"Case studies are the highest-leverage B2B asset and the hardest to write without fluff."}
+      ]
+    }
+  },
+  analyst: {
+    label: "Data / business analyst",
+    comps: [
+      {id:"sql", name:"Querying & data hygiene"},
+      {id:"stats", name:"Descriptive stats & inference"},
+      {id:"comm", name:"Communicating a finding"}
+    ],
+    modules: {
+      sql: [
+        {w:1, t:"Load one messy public dataset and write 10 queries that answer questions you actually have", why:"Query fluency comes from questions you care about, not from syntax drills."},
+        {w:3, t:"Document every cleaning decision you made and why", why:"The audit trail is the deliverable; anyone can drop nulls."}
+      ],
+      stats: [
+        {w:2, t:"Re-derive one result from a published report using its own data, and note where you cannot", why:"Rebuilding someone else's number teaches you which assumptions carry the result."},
+        {w:4, t:"Run a small A/B read-out and state the confidence interval before the point estimate", why:"Analysts get trusted for calibrated uncertainty, not confident decimals."}
+      ],
+      comm: [
+        {w:2, t:"Turn one analysis into a single slide with the finding as the headline", why:"If the headline is not a sentence with a verb, the analysis is not finished."},
+        {w:4, t:"Present the same finding to a non-technical listener and record where they stop you", why:"The questions people ask are the specification for the next version."}
+      ]
+    }
+  },
+  ld: {
+    label: "L&D program manager",
+    comps: [
+      {id:"needs", name:"Needs analysis"},
+      {id:"design", name:"Learning design & assessment"},
+      {id:"measure", name:"Measuring behavior change"}
+    ],
+    modules: {
+      needs: [
+        {w:1, t:"Interview three people in one role about what they cannot do yet — not what course they want", why:"Needs analysis fails when it collects preferences instead of performance gaps."},
+        {w:3, t:"Map one team's actual workflow and mark where a skill gap causes rework", why:"Gaps that cost money get funded; gaps that are merely interesting do not."}
+      ],
+      design: [
+        {w:2, t:"Design a 30-minute module with a task the learner can fail, not a quiz they can guess", why:"Assessment design is where most corporate learning quietly gives up."},
+        {w:4, t:"Build the rubric before the content", why:"If you cannot say what good looks like, the content is decoration."}
+      ],
+      measure: [
+        {w:2, t:"Write the evaluation plan first: what behavior, observed how, by whom, at what interval", why:"Kirkpatrick level 3 is won or lost in the planning meeting, not the survey."},
+        {w:4, t:"Report one program's result including the part that did not work", why:"Credibility compounds; the honest slide is the one that gets you invited back."}
+      ]
+    }
+  }
+};
+
+const STRENGTH = {
+  writing: "your existing strength — writing and research — means the paths below skip 'how to write' and go straight to the parts you have not done",
+  excel: "your Excel fluency lets the analytical weeks go faster, so the path front-loads judgment work instead of tooling",
+  facilitation: "your facilitation and interview experience means the customer-facing weeks are the fastest place for you to produce something usable"
+};
+
+function build(){
+  const roleKey = document.getElementById('role').value;
+  const skillKey = document.getElementById('skill').value;
+  const d = DATA[roleKey];
+  const weeks = [1,2,3,4];
+  const out = document.getElementById('out');
+  document.getElementById('outTitle').textContent = "Four weeks toward: " + d.label;
+  document.getElementById('outWhy').textContent = "Assumes " + STRENGTH[skillKey] + ".";
+
+  const host = document.getElementById('weeks');
+  host.innerHTML = "";
+  weeks.forEach(w=>{
+    let items = [];
+    Object.keys(d.modules).forEach(cid=>{
+      d.modules[cid].filter(m=>m.w===w).forEach(m=>{
+        const cname = (d.comps.find(c=>c.id===cid)||{}).name || cid;
+        items.push({cname, t:m.t, why:m.why});
+      });
+    });
+    if(!items.length) return;
+    const div = document.createElement('div');
+    div.className = 'week';
+    const b = document.createElement('b');
+    b.textContent = "WEEK " + w;
+    div.appendChild(b);
+    items.forEach(it=>{
+      const p1 = document.createElement('p');
+      p1.innerHTML = "<b>" + it.cname + ":</b> " + it.t;
+      const p2 = document.createElement('p');
+      p2.style.color = "#5b6773";
+      p2.style.fontSize = "13px";
+      p2.textContent = "Why: " + it.why;
+      div.appendChild(p1);
+      div.appendChild(p2);
+    });
+    host.appendChild(div);
+  });
+
+  const chips = document.getElementById('chips');
+  chips.innerHTML = "";
+  const check = document.createElement('span');
+  check.className='chip';
+  check.textContent = "End-of-path check: explain your week 4 output to someone outside the field, in 90 seconds, without notes";
+  chips.appendChild(check);
+
+  out.classList.add('on');
+}
+
+document.getElementById('go').addEventListener('click', build);
+</script>
+</body>
+</html>
